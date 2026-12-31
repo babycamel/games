@@ -7,6 +7,14 @@ They are a work in progress.
 
 [Ken thompson's 1969 Space Travel game ported to a browser game](https://babycamel.github.io/space_travel.html) This is a replica of the game that gave birth to UNIX
 
+[Velvet empresses of Deimos](https://babycamel.github.io/velvet_empresses_of_deimos.html) inspired by Leather goddesses of phobos which featured in the movie the Martian.
+
+[Chinese chess](https://babycamel.github.io/xiangqi.html)
+
+[An Excel clone with an Easter Egg - created as a joke not really a game](https://babycamel.github.io/excel_clone.html) I created this for a comment in response to a post by Joe Reis on IT departments using Excel to track vibe coding projects , yes I know it's a recursion joke.
+
+
+
 
 
 
