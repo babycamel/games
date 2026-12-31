@@ -14,6 +14,8 @@ They are a work in progress.
 
 [An Excel clone with an Easter Egg - created as a joke not really a game](https://babycamel.github.io/excel_clone.html) I created this for a comment in response to a post by Joe Reis on IT departments using Excel to track vibe coding projects , yes I know it's a recursion joke.
 
+[A piano player](https://babycamel.github.io/piano_player.html) A piano player - a pianola for the new age.
+
 
 
 
