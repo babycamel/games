@@ -1,4 +1,5 @@
-# Games
+# Games - created in the browser and deployed in the browser
+
 Educational games - released for world fisheries day and because I got bored. Yes, the are AI generated some might call it slop, but I don't use any of the usual LLMs or code generators. They are generated from the standard Google search bar, some need some refinement but some are based on a one-shot prompt. So it's a good exercisie in prompt engineering to see if you can write a one-shot prompt that generates a function computer game of interest.
 
 They are a work in progress.
